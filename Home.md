@@ -22,4 +22,9 @@ Breakout es un videojuego desarrollado por Steve Wozniak en el año 1976 y consi
 
 ## Diagrama de clases
 
+## Descripción de las estructuras de bases de datos desarrolladas
+
+## Descripción detallada de los algoritmos desarrollados
+
+## Problemas encontrados
 
