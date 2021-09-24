@@ -18,7 +18,7 @@ Desarrollar una aplicación utilizando el lenguaje de programación C++.
 ## Descripción breve del problema
 Breakout es un videojuego desarrollado por Steve Wozniak en el año 1976 y consiste en una barra ubicada en la parte inferior de la pantalla, la cual es controlada por el jugador intentando no dejar que un balón de color blanco salga por la parte inferior de la pantalla. La idea es que la bola haga contacto y destruya los bloques que se encuentran en la parte superior de la pantalla. El color del bloque determina la puntuación que se obtiene.
 
-![](https://www.marketing-branding.com/atari-breakout-jugar-google-doodle/)
+![](https://github.com/irenegarzonam/Proyecto1Datos2/blob/main/wiki_images/atari-breakout-google-doodle.jpg)
 
 ## Diagrama de clases
 
