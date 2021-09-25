@@ -36,7 +36,7 @@ Para las listas como la de bloques o de vidas(bolas).
 
 ## Descripción detallada de los algoritmos desarrollados
 
-### Envió-Recepción de mensajes**
+### Envió-Recepción de mensajes
 Este se base en establecer una estructura de comunicación efectiva según sea el caso de recibir o enviar mensajes, descriptivamente se desarrolla con base al siguiente orden; enviar mensaje- recibir el mensaje- interpretar su significado. Donde independientemente si el mensaje es enviado por el servidor(Host) programado en C++ o el cliente programado en el mismo lenguaje, este seguirá la ruta mencionada.
 
 
