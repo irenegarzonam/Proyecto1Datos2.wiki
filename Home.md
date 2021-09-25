@@ -43,3 +43,6 @@ Este se base en establecer una estructura de comunicación efectiva según sea e
 
 ## Problemas encontrados
 
+Trabajar con Linux fue todo un desafío, la maquina virtual nos dio muchos problemas y tuvimos que reconstruirla.
+ 
+Además que debido a la virtualidad no nos ayudo a encontrar muchas respuestas
