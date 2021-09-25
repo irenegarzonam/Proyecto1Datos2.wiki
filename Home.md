@@ -22,9 +22,21 @@ Breakout es un videojuego desarrollado por Steve Wozniak en el año 1976 y consi
 
 ## Diagrama de clases
 
+![](https://github.com/irenegarzonam/Proyecto1Datos2/blob/main/wiki_images/Proyecto%201%20de%20Datos%202.png)
+
 ## Descripción de las estructuras de bases de datos desarrolladas
 
+Utilizamos un modelo de tipo jerárquico, que también tiene características del modelo de red.
+
+Eliminación
+Operación de borrado de un registro de la estructura. Se borran los bloques si estos son pegados por la bola y si la bola toca el segmento inferior del juego esta es borrada.
+
+Pila
+Para las listas como la de bloques o de vidas(bolas).
+
 ## Descripción detallada de los algoritmos desarrollados
+
+
 
 ## Problemas encontrados
 
