@@ -42,6 +42,8 @@ Este se base en establecer una estructura de comunicación efectiva según sea e
 
 
 ## Problemas encontrados
+Este repositorio nos dio problemas asi que creamos el proyecto desde el inicio, https://github.com/irenegarzonam/Prueba2Proyecto1Datos2
+
 
 Trabajar con Linux fue todo un desafío, la maquina virtual nos dio muchos problemas y tuvimos que reconstruirla.
  
